@@ -1,0 +1,17 @@
+# ── Core test runner ──────────────────────────────────────────────────────────
+pytest==8.2.2
+
+# ── Browser automation ────────────────────────────────────────────────────────
+playwright==1.44.0
+
+# ── Parallel execution ────────────────────────────────────────────────────────
+pytest-xdist==3.5.0
+
+# ── HTML reporting ────────────────────────────────────────────────────────────
+pytest-html==4.1.1
+
+# ── Timeout guard ─────────────────────────────────────────────────────────────
+pytest-timeout==2.3.1
+
+# ── Type stubs (optional, for IDE support) ────────────────────────────────────
+# pip install types-requests  # if requests is used in future utilities
